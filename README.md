@@ -2,6 +2,9 @@
 
 A hand-tracking based virtual drawing application built using Computer Vision. Draw on screen using just your index finger — no mouse, no touch, just air!
 
+## Output
+![Air Canvas Output](output.png)
+
 ## Features
 
 - ✋ Real-time hand tracking using MediaPipe
